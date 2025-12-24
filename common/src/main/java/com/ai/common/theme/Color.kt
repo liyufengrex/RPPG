@@ -1,0 +1,60 @@
+package com.ai.common.theme
+
+import androidx.compose.ui.graphics.Color
+
+
+//浅色
+val LOnPrimary = Color(0xFFFFFFFF)//按钮文字颜色
+val LonBackground = Color(0xFF000000)
+val LOnSurfaceVariant = Color(0xFF636363)
+val LBackground = Color(0xFFFFFFFF)
+val LOutline = Color(0xFFE1E1E1)
+val LPrimary = Color(0xFF4377EC)
+val LSecondaryContainer = Color(0xFFF4F4F4)
+
+val basic_color_000000 = Color(0xFF000000)
+val basic_color_333333 = Color(0xFF333333)
+val basic_color_1c1c1e = Color(0xFF1c1c1e)
+val basic_color_878787 = Color(0xFF878787)
+val basic_color_EEEEEE = Color(0xFFEEEEEE)
+val basic_color_FFFFFF = Color(0xFFFFFFFF)
+val basic_color_a5a5a5 = Color(0xFFa5a5a5)
+val basic_color_f7f7f7 = Color(0xFFF7F7F7)
+val basic_color_e1e1e1 = Color(0xFFe1e1e1)
+val basic_color_d1d1d1 = Color(0xFFd1d1d1)
+val basic_color_355CFF = Color(0xFF355CFF)
+val basic_color_a4a4a4 = Color(0xFFa4a4a4)
+val basic_color_424242 = Color(0xFF424242)
+val basic_color_666666 = Color(0xFF666666)
+val basic_color_ff0000 = Color(0xFFff0000)
+val basic_color_F7F7F7 = Color(0xFFF7F7F7)
+val basic_color_939393 = Color(0xFF939393)
+val basic_color_BFBFBF = Color(0xFFBFBFBF)
+val basic_color_BABABA = Color(0xFFBABABA)
+val basic_color_C0C0C0 = Color(0xFFC0C0C0)
+val basic_color_9A9A9A= Color(0xFF9A9A9A)
+val basic_color_636363= Color(0xFF636363)
+val basic_color_d5d5d5= Color(0xFFd5d5d5)
+val basic_color_494949= Color(0xFF494949)
+val basic_color_00feee= Color(0xFF00feee)
+val basic_color_323232= Color(0xFF323232)
+val color_ff0000 = Color(0XFFFF0000)
+val basic_color_F5F5F5 = Color(0xFFF5F5F5)
+val basic_color_33CCCCCC = Color(0x33CCCCCC)
+val basic_color_0D2196F3 = Color(0x0D2196F3)
+val basic_color_EDEDED = Color(0xFFEDEDED)
+val basic_color_7F7F7F = Color(0xFF7F7F7F)
+val basic_color_36D7F1FF = Color(0x5CD7F1FF)
+val basic_color_A0D8FF = Color(0xFFA0D8FF)
+val basic_color_0066f9 = Color(0xFF0066f9)
+
+//深色
+val DOnPrimary = Color(0xFFFFFFFF)
+val DonBackground = Color(0xFFFFFFFF)
+val DOnSurfaceVariant = Color(0xFF636363)
+val DBackground = Color(0xFF000000)
+val DOutline = Color(0xFFE1E1E1)
+val DPrimary = Color(0xFF4377EC)
+val DSecondaryContainer = Color(0xFF191919)
+
+val BluePrivate = Color(0xFF5468BA)

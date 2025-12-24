@@ -1,0 +1,52 @@
+plugins {
+    alias(libs.plugins.androidLibrary)
+    alias(libs.plugins.jetbrainsKotlinAndroid)
+    alias(libs.plugins.kapt)
+    alias(libs.plugins.kotlin.compose)
+}
+
+android {
+    namespace 'com.ai.common'
+    compileSdk rootProject.ext.compileSdkVersion
+
+    defaultConfig {
+        minSdk rootProject.ext.minSdkVersion
+
+        consumerProguardFiles "consumer-rules.pro"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+    buildFeatures {
+        dataBinding true
+        compose true
+    }
+
+}
+
+dependencies {
+    api libs.androidx.core.ktx
+    api libs.androidx.appcompat.appcompat
+    api libs.com.google.android.material.material
+    api libs.androidx.fragment.fragment.ktx
+    api(libs.androidx.activity.compose)
+    api(platform(libs.androidx.compose.bom))
+    api libs.androidx.activity
+    api libs.androidx.constraintlayout.constraintlayout
+    api(libs.androidx.ui)
+    api(libs.androidx.ui.graphics)
+    api(libs.androidx.ui.tooling.preview)
+    api(libs.androidx.material3)
+    debugImplementation(libs.androidx.ui.tooling)
+}

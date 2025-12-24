@@ -1,0 +1,43 @@
+pluginManagement {
+    repositories {
+        maven { url = uri("${rootProject.projectDir}/localrepo") }
+        maven { url 'https://jitpack.io' }
+        maven { url 'https://maven.aliyun.com/repository/public/' }
+        maven { url 'https://maven.aliyun.com/repository/google/' }
+        maven { url 'https://maven.aliyun.com/repository/gradle-plugin' }
+        maven { url 'https://mirrors.cloud.tencent.com/android-repo/' }
+        maven { url 'https://mirrors.cloud.tencent.com/jcenter/' }
+        google {
+            content {
+                includeGroupByRegex("com\\.android.*")
+                includeGroupByRegex("com\\.google.*")
+                includeGroupByRegex("androidx.*")
+            }
+        }
+        mavenCentral()
+        gradlePluginPortal()
+        maven { url 'https://repo1.maven.org/maven2/' }
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        maven { url = uri("${rootProject.projectDir}/localrepo") }
+        maven { url 'https://jitpack.io' }
+        maven { url 'https://maven.aliyun.com/repository/public/' }
+        maven { url 'https://maven.aliyun.com/repository/google/' }
+        maven { url 'https://maven.aliyun.com/repository/gradle-plugin' }
+        maven { url 'https://mirrors.cloud.tencent.com/android-repo/' }
+        maven { url 'https://mirrors.cloud.tencent.com/jcenter/' }
+        maven { url 'https://mirrors.cloud.tencent.com/maven/' }
+        google()
+        mavenCentral()
+        maven { url 'https://mvn.getui.com/nexus/content/repositories/releases' }
+        maven { url 'https://repo1.maven.org/maven2/' }
+    }
+}
+
+rootProject.name = "RPPG"
+include ':app'
+include ':common'
