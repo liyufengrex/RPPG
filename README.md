@@ -184,15 +184,11 @@ MediaPipe 已支持，但 ROI 重叠会导致信号串扰，建议单人场景�
 
 ## 7. 源码 & 引用
 
-[GitHub - RPPG-Android](https://github.com/yourname/rppg-android) 欢迎 Star & PR！
+[GitHub - RPPG-Android](https://github.com/liyufengrex/RPPG) 欢迎 Star & PR！
 
-```bibtex
-@article{de2014pos,
-  title={POS: A novel method for non-contact heart rate measurement},
-  author={De Haan, Gerard and Jeanne, Vincent},
-  journal={IEEE T-IP},
-  year={2014}
-}
-```
+## 8. 效果演示
+![RPPG Demo](image/rppg.gif)
+
+
 
 
